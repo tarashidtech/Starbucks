@@ -1,0 +1,29 @@
+@font-face {
+    font-family: bold ;
+    src: url(../../fonts/SoDoSans-Bold.49f6eaa3.woff);
+}
+
+@font-face {
+    font-family: regular ;
+    src: url(../../fonts/SoDoSans-Regular.fb96a065.woff);
+}
+
+@font-face {
+    font-family: semibold ;
+    src: url(../../fonts/SoDoSans-SemiBold.6aebdeb6.woff);
+}
+
+*{
+    text-decoration: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+}
+
+div.wrapper{
+    width: 100%;
+    height: auto;
+}
